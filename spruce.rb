@@ -3,15 +3,15 @@ require "fileutils"
 class Spruce < Formula
   homepage "https://github.com/geofffranks/spruce"
 
-  v = "v1.35.28" # CI Managed
+  v = "v1.35.29" # CI Managed
   version v
 
   if Hardware::CPU.arm?
     url "https://github.com/geofffranks/spruce/releases/download/#{v}/spruce-darwin-arm64"
-    sha256 "95c69c68925595d191d229b0bcfc3dda57ceeb6a6d816b0482f477f12f1a9eb1" # CI Managed arm64
+    sha256 "3d107c38965d987588266a448378d25eed5be6ed9e7431eeb851daca635d2e2d" # CI Managed arm64
   else
     url "https://github.com/geofffranks/spruce/releases/download/#{v}/spruce-darwin-amd64"
-    sha256 "3a1ed1b9faa7360c419ae69453a1e1e3cf2531cc2231b56108669b7cc539e41a" # CI Managed
+    sha256 "a90da9a7f64b555be1da540616cae80f2acd43baedc11e1b327156eec57be3e0" # CI Managed
   end
 
   def install
