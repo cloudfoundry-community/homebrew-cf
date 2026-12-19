@@ -3,16 +3,16 @@ require "fileutils"
 class UaaCli < Formula
   homepage "https://github.com/cloudfoundry-incubator/uaa-cli"
 
-  v = "v0.24.0" # CI Managed
+  v = "v0.25.0" # CI Managed
   @@verNum = v.sub "v", ""
   version v
 
   if Hardware::CPU.arm?
     url "https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v#{@@verNum}/uaa-darwin-arm64-#{@@verNum}"
-    sha256 "ca3162b7a044eb91e2258de55044e8dd87e17f14069b2d5d3e0f590f23874c85" # CI Managed arm64
+    sha256 "91ba96bab8e9a94c631b5a2ab5ba25119fe1b8e9383a5994a7ce67573a98c3bb" # CI Managed arm64
   else
     url "https://github.com/cloudfoundry-incubator/uaa-cli/releases/download/v#{@@verNum}/uaa-darwin-amd64-#{@@verNum}"
-    sha256 "86b5591eb9c9b91afb5a89bf837c4ca33666cecc7b985d4d4a570fa30c62a55f" # CI Managed
+    sha256 "9a5c5274e8cf4c98db6101766cd4ac10017c1bfb636286c7d8bad1ed37e1e5ad" # CI Managed
   end
 
   def install
